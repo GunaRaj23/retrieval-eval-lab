@@ -1,0 +1,16 @@
+{"id": "q01", "text": "renew Aurora telescope loan", "slice": "keyword", "grades": {"aurora-renewals": 3}}
+{"id": "q02", "text": "telescope hold photo ID at service desk", "slice": "keyword", "grades": {"aurora-holds": 3}}
+{"id": "q03", "text": "storm closure workshops and loan due dates", "slice": "keyword", "grades": {"storm": 3}}
+{"id": "q04", "text": "parking plate number validation", "slice": "keyword", "grades": {"parking": 3}}
+{"id": "q05", "text": "how do I push the due date back for my borrowed binoculars", "slice": "paraphrase", "grades": {"aurora-renewals": 3}}
+{"id": "q06", "text": "where is the step-free way in", "slice": "paraphrase", "grades": {"access": 3}}
+{"id": "q07", "text": "can I drop off my borrowed telescope outside opening times", "slice": "paraphrase", "grades": {"aurora-returns": 3}}
+{"id": "q08", "text": "can I freeze my subscription", "slice": "paraphrase", "grades": {"membership": 1}}
+{"id": "q09", "text": "return loaned equipment locker after closing not a garden kit", "slice": "near-neighbor", "grades": {"aurora-returns": 3, "bloom-returns": 0}}
+{"id": "q10", "text": "cancel class refund credit not membership", "slice": "near-neighbor", "grades": {"credits": 3, "membership": 0}}
+{"id": "q11", "text": "reserve a room for group artwork deposit", "slice": "near-neighbor", "grades": {"studio": 3, "quiet-room": 0}}
+{"id": "q12", "text": "waiting list for renewing gear rather than signing up for a workshop", "slice": "near-neighbor", "grades": {"aurora-renewals": 3, "waitlist": 0}}
+{"id": "q13", "text": "overdue loan grace period and renewals", "slice": "multi-document", "grades": {"aurora-fees": 3, "aurora-renewals": 2}}
+{"id": "q14", "text": "when does workshop cancellation earn credit and how long does a waitlist offer last", "slice": "multi-document", "grades": {"credits": 3, "waitlist": 3}}
+{"id": "q15", "text": "return locator after closing and missing gear replacement cost", "slice": "multi-document", "grades": {"aurora-returns": 3, "aurora-fees": 2}}
+{"id": "q16", "text": "service desk telescope asset tag damage and hold", "slice": "multi-document", "grades": {"repair": 3, "aurora-holds": 3}}
